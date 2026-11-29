@@ -1,4 +1,4 @@
-URGENT: Update of "@iobroker/testing" and "@iobroker/legacy-testing" required
+Update of "@iobroker/testing" and "@iobroker/legacy-testing" required
 ### Notification from ioBroker Check and Service Bot
 
 *This issue contains an English and a German section.*
@@ -7,7 +7,7 @@ URGENT: Update of "@iobroker/testing" and "@iobroker/legacy-testing" required
 
 Dear adapter developer,
 
-Please update `@iobroker/testing` to version **6.3.4** and/or `@iobroker/legacy-testing` to version **4.0.2** as soon as possible, whichever of these packages is used by your code.
+Please update `@iobroker/testing` to version **6.3.4** and/or `@iobroker/legacy-testing` to version **4.0.2** as soon as applicable, whichever of these packages is used by your code.
 
 **Without updating these packages to the newest release, ALL CI runs (new, release, tests after committing, any PR tests) will fail.**
 
@@ -30,7 +30,7 @@ _ioBroker Check and Service Bot_
 
 Liebe Adapterentwickler,
 
-bitte aktualisiere `@iobroker/testing` auf Version **6.3.4** und/oder `@iobroker/legacy-testing` auf Version **4.0.2** so schnell wie möglich — je nachdem, welches dieser Pakete in deinem Code verwendet wird.
+bitte aktualisiere `@iobroker/testing` auf Version **6.3.4** und/oder `@iobroker/legacy-testing` auf Version **4.0.2** so bald als möglich — je nachdem, welches dieser Pakete in deinem Code verwendet wird.
 
 **Ohne die Aktualisierung auf die neueste Version werden ALLE CI-Läufe (neue Builds, Releases, Tests nach Commits sowie PR-Tests) fehlschlagen.**
 
