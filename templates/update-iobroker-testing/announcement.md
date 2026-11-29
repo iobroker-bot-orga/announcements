@@ -1,4 +1,4 @@
-**[URGENT]** Update of "@iobroker/testing" and "@iobroker/legacy-testing" required
+URGENT: Update of "@iobroker/testing" and "@iobroker/legacy-testing" required
 ### Notification from ioBroker Check and Service Bot
 
 *This issue contains an English and a German section.*
