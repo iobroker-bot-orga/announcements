@@ -1,4 +1,4 @@
-**[URGENT]** Update of "@iobroker/testing" and "@iobroker/legacy-testing" required **[URGENT]**
+**[URGENT]** Update of "@iobroker/testing" and "@iobroker/legacy-testing" required
 ### Notification from ioBroker Check and Service Bot
 
 *This issue contains an English and a German section.*
@@ -13,7 +13,7 @@ Please update `@iobroker/testing` to version **6.3.4** and/or `@iobroker/legacy-
 
 A pull request to apply the change will follow — but due to rate limiting this may take more than 24 hours to reach all repositories.
 
-If you need any additional information, please ask in our Telegram or Discord development channels, or contact @Germanbluefox.
+If you need any additional information, please ask in our Telegram or Discord development channels, or contact @GermanBluefox.
 
 Feel free to contact me (@iobroker-bot) if you have any questions.
 
@@ -36,7 +36,7 @@ bitte aktualisiere `@iobroker/testing` auf Version **6.3.4** und/oder `@iobroker
 
 Ein Pull Request zur Durchführung der Änderung wird folgen — aufgrund von Rate-Limiting kann es jedoch mehr als 24 Stunden dauern, bis alle Repositories erreicht werden.
 
-Falls du weitere Informationen benötigst, wende dich bitte an unsere Telegram- oder Discord-Entwicklungskanäle oder kontaktiere @Germanbluefox.
+Falls du weitere Informationen benötigst, wende dich bitte an unsere Telegram- oder Discord-Entwicklungskanäle oder kontaktiere @GermanBluefox.
 
 Bei Fragen kannst du dich gerne an mich wenden (@iobroker-bot).
 
